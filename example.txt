@@ -1,8 +1,8 @@
 My Grocery List
-- Apples
-- Bananas
+- not allowed
+- ew
 - Potato Chips
 - Eggs
 - Butter
 - Sugar
-- Lemons
+- too sour
