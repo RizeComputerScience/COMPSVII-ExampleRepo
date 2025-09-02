@@ -2,7 +2,15 @@ My Grocery List
 - Apples
 - Bananas
 - Potato Chips
+- Milk
 - Eggs
 - Butter
+- Orange
 - Sugar
 - Lemons
+
+Hello from my new branch!
+Hello!
+Hello!!!
+
+Do you like sushi? I do!
