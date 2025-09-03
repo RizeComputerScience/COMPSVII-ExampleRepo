@@ -1,8 +1,7 @@
 My Grocery List
-- not allowed
-- ew
+- No fruit
+- ALL chocolate
 - Potato Chips
 - Eggs
 - Butter
 - Sugar
-- too sour
