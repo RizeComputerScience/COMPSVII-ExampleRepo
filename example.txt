@@ -1,8 +1,7 @@
 My Grocery List
-- Apples
-- Bananas
+- No fruit
+- ALL chocolate
 - Potato Chips
 - Eggs
 - Butter
 - Sugar
-- Lemons
