@@ -6,3 +6,6 @@ My Grocery List
 - Butter
 - Sugar
 - Lemons
+- Cheese
+- Chocolate
+- Hello from my new branch! 
