@@ -6,3 +6,7 @@ My Grocery List
 - Butter
 - Sugar
 - Lemons
+- Apple Juice
+- Orange Juice
+- Corn
+- Chicken
