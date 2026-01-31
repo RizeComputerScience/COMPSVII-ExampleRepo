@@ -6,3 +6,10 @@ My Grocery List
 - Butter
 - Sugar
 - Lemons
+- Apple Juice
+- Orange Juice
+- Corn
+- Chicken
+- Beef
+- Arepas
+- Hello There 
