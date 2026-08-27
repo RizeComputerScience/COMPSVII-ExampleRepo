@@ -1,8 +1,10 @@
 My Grocery List
-- Apples
+- REMOVE Apples
 - Bananas
 - Potato Chips
 - Eggs
 - Butter
 - Sugar
 - Lemons
+- ADD Cookies
+- ADD Milk
