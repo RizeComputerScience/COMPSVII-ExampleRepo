@@ -1,4 +1,5 @@
 Hello from my new branch!
+I'm still practicing how to create, save, and merge branches.
 
 My Grocery List
 - REMOVE Apples
