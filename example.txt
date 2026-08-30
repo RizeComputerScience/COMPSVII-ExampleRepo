@@ -1,8 +1,12 @@
+Hello from my new branch!
+
 My Grocery List
-- Apples
-- Bananas
+- REMOVE Apples
 - Potato Chips
 - Eggs
+- Bread
 - Butter
 - Sugar
-- Lemons
+- ADD Cookies
+- ADD Milk
+- ADD Doritos for Michael
