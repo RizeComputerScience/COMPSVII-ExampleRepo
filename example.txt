@@ -6,3 +6,7 @@ My Grocery List
 - Butter
 - Sugar
 - Lemons
+-Pizza
+-Walnuts
+
+Howdy!
